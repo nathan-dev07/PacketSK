@@ -1,0 +1,15 @@
+name: PacketSK
+version: '0.1.3'
+main: dev.packetsk.PacketSK
+api-version: '26.1'
+description: Read, change, cancel and send packets with Skript.
+depend: [Skript, packetevents]
+commands:
+  packetsk:
+    description: Look up packet types and their fields
+    usage: /packetsk
+    permission: packetsk.packets
+permissions:
+  packetsk.packets:
+    description: Use /packetsk
+    default: op
